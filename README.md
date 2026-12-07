@@ -1,114 +1,114 @@
-# WastePNOA
-
-**WastePNOA** is a dataset for research on waste-related objects and/or areas in aerial imagery from the Spanish National Plan for Aerial Orthophotography (PNOA).
-
-> **Note:** Replace any bracketed fields below with the verified project details before publishing.
+# WastePNOA: A Dataset for Waste Disposal Site Detection Using PNOA Imagery
 
 ## Overview
 
-WastePNOA is intended to support the development and evaluation of computer-vision methods for identifying waste-related targets in aerial and orthophoto imagery. This repository provides information about the dataset, its organization, annotations, and access.
+**WastePNOA** is a large-scale, Very-High-Resolution (VHR) aerial imagery dataset designed for the detection and semantic segmentation of solid waste disposal sites.
 
-## Dataset highlights
+The dataset is based on imagery acquired through the **Spanish National Aerial Orthophotography Plan** (*Plan Nacional de Ortofotografía Aérea -- PNOA*), covering different geographical regions across Spain and multiple acquisition years between **2013 and 2023**.
 
-- **Source imagery:** PNOA aerial imagery.
-- **Data type:** Geospatial / aerial imagery.
-- **Annotations:** [Describe annotation format and target classes.]
-- **Geographic coverage:** [Specify regions or coverage.]
-- **Temporal coverage:** [Specify image acquisition years.]
-- **Intended use:** Research and development in remote sensing, object detection, semantic segmentation, and environmental monitoring.
+WastePNOA comprises **24,884 image patches** collected from **132 landfill sites**, with each image having a spatial resolution of **512 × 512 pixels**. The dataset provides pixel-level annotations for three semantic classes:
 
-## Dataset statistics
+1. **Waste:** Visible accumulations of solid waste materials.
+2. **Leachate Pond:** Liquid accumulation areas associated with landfill drainage systems.
+3. **Background:** All remaining areas, including soil, vegetation, roads, infrastructure, and other surfaces.
 
-Fill in the values below using the final dataset release.
+The dataset is designed to support the development and evaluation of deep learning approaches for automated waste disposal site detection, semantic segmentation, and environmental monitoring.
 
-| Statistic | Value |
-|---|---:|
-| Total images / tiles | [N] |
-| Total annotated instances | [N] |
-| Geographic area covered | [Area] |
-| Number of classes | [N] |
-| Image resolution / ground sampling distance | [Value] |
-| Acquisition period | [Years] |
+## Dataset Highlights
 
-## Semantic classes
+WastePNOA introduces several characteristics that make it suitable for research on remote-sensing-based waste detection:
 
-The table below should match the class names and IDs used in the released annotation files.
+- **Large-scale dataset:** 24,884 image patches collected from 132 landfill sites.
+- **Very-High-Resolution imagery:** Aerial orthophotos with varying Ground Sampling Distances (GSD).
+- **Temporal diversity:** Images acquired between 2013 and 2023.
+- **Spatial diversity:** Coverage across different geographical regions of Spain.
+- **Pixel-level annotations:** Three semantic classes, including waste and leachate ponds.
+- **Background-only samples:** 21,318 images containing only background information.
+- **Generalization benchmarks:** Two complementary dataset distributions designed to evaluate spatial and temporal generalization.
 
-| Class ID | Class name | Description |
-|---:|---|---|
-| 0 | [Class name] | [Short description] |
-| 1 | [Class name] | [Short description] |
-| 2 | [Class name] | [Short description] |
+## Dataset Statistics
 
-Add or remove rows so that this table exactly reflects the dataset labels.
-
-## Spatial and temporal distribution
-
-Describe the geographic distribution of the samples and the years in which the source imagery was acquired. If available, include a map or chart showing the distribution by region and acquisition year.
-
-| Dimension | Coverage |
+| Characteristic | Description |
 |---|---|
-| Geographic distribution | [Regions / provinces / municipalities] |
-| Acquisition years | [Years] |
-| Coordinate reference system | [CRS, e.g. EPSG code] |
+| Dataset name | WastePNOA |
+| Image source | Spanish PNOA |
+| Acquisition platform | Aircraft |
+| Geographical coverage | Spain |
+| Acquisition period | 2013–2023 |
+| Number of landfill sites | 132 |
+| Total number of image patches | 24,884 |
+| Image dimensions | 512 × 512 pixels |
+| Annotation type | Pixel-level |
+| Number of semantic classes | 3 |
+| Foreground image patches | 3,566 |
+| Background-only image patches | 21,318 |
 
-## Repository structure
+### Semantic Classes
 
-Update this example to match the files included in the release.
+| Class | Description |
+|---|---|
+| **Waste** | Solid waste accumulations |
+| **Leachate Pond** | Liquid accumulation associated with landfill drainage |
+| **Background** | All other image regions |
 
-```text
-WastePNOA/
-├── images/              # Image tiles or orthophoto patches
-├── annotations/         # Labels / masks / vector annotations
-├── metadata/            # Image and geographic metadata
-├── splits/              # Train / validation / test split files
-└── README.md
-```
+## Dataset Distributions
 
-## Dataset access
+To investigate different generalization scenarios, WastePNOA introduces two complementary dataset distributions.
 
-[Explain how to download or request access to the dataset. Add a direct URL or DOI when available.]
+### 1. WastePNOA-Spatial (WastePNOA-S)
 
-## Recommended citation
+**WastePNOA-S** is designed to evaluate spatial generalization, particularly the ability of deep learning models to detect waste disposal sites in geographically unseen areas.
 
-If you use WastePNOA in your research, please cite the dataset using the reference below.
+The distribution is divided into three groups:
+
+| Group | Acquisition Years | Foreground Images | Background-only Images |
+|---|---|---:|---:|
+| A | 2013, 2016, 2019, 2022 | 1,137 | 5,178 |
+| B | 2014, 2017, 2020, 2023 | 1,241 | 7,994 |
+| C | 2015, 2018, 2021 | 1,188 | 8,146 |
+| **Total** | **2013–2023** | **3,566** | **21,318** |
+
+### 2. WastePNOA-Temporal (WastePNOA-T)
+
+**WastePNOA-T** is designed to evaluate temporal generalization by investigating the ability of deep learning models to detect waste disposal sites across different acquisition periods.
+
+The distribution is divided into four groups:
+
+| Group | Acquisition Years | Foreground Images | Background-only Images |
+|---|---|---:|---:|
+| A | 2013–2014 | 540 | 2,187 |
+| B | 2015–2017 | 971 | 6,115 |
+| C | 2018–2020 | 879 | 5,395 |
+| D | 2021–2023 | 1,176 | 7,621 |
+| **Total** | **2013–2023** | **3,566** | **21,318** |
+
+## Dataset Access
+
+The WastePNOA dataset is publicly available through the official M4D (Multimedia Understanding Group) website.
+
+- **Dataset:** https://m4d.iti.gr/results/
+- **Publication:** https://doi.org/10.3390/rs18224003
+
+Please refer to the dataset access page for the available files and download instructions.
+
+## Citation
+
+If you use WastePNOA in your research, please cite the following publication:
 
 ```bibtex
-@dataset{wastepnoa,
-  title     = {WastePNOA: [Full dataset title]},
-  author    = {[Author names]},
-  year      = {[Year]},
-  publisher = {[Repository or publisher]},
-  version   = {[Version]},
-  doi       = {[DOI or persistent URL]}
+@Article{tsionkis2026wastepnoa,
+  author  = {Tsionkis, Georgios and
+             Gkountakos, Konstantinos and
+             Ioannidis, Konstantinos and
+             Tsikrika, Theodora and
+             Vrochidis, Stefanos and
+             Kompatsiaris, Ioannis},
+  title   = {WastePNOA: A Dataset for Waste Disposal Site Detection Using PNOA Imagery},
+  journal = {Remote Sensing},
+  year    = {2026},
+  volume  = {18},
+  number  = {22},
+  pages   = {4003},
+  doi     = {10.3390/rs18224003}
 }
 ```
-
-## Applications
-
-Potential applications include:
-
-- Detection and mapping of waste-related targets in aerial imagery.
-- Semantic segmentation of annotated waste areas or objects.
-- Geospatial analysis and environmental monitoring.
-- Benchmarking machine-learning methods for remote-sensing imagery.
-
-## Acknowledgements
-
-[Credit the PNOA programme, imagery providers, institutions, funding bodies, and contributors as appropriate.]
-
-## License
-
-[Specify the dataset license and any separate terms governing the underlying PNOA imagery.]
-
----
-
-## Markdown table troubleshooting
-
-The tables in this README use standard GitHub Flavored Markdown. For GitHub to render them correctly:
-
-1. Leave a blank line before and after each table.
-2. Keep the header separator row (for example, `|---|---|`).
-3. Do not indent table rows or place them inside a fenced code block.
-4. Use a pipe (`|`) between every cell.
-5. If a cell needs a literal pipe character, escape it as `\|`.
