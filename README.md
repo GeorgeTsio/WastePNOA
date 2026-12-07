@@ -14,18 +14,6 @@ WastePNOA comprises **24,884 image patches** collected from **132 landfill sites
 
 The dataset is designed to support the development and evaluation of deep learning approaches for automated waste disposal site detection, semantic segmentation, and environmental monitoring.
 
-## Dataset Highlights
-
-WastePNOA introduces several characteristics that make it suitable for research on remote-sensing-based waste detection:
-
-- **Large-scale dataset:** 24,884 image patches collected from 132 landfill sites.
-- **Very-High-Resolution imagery:** Aerial orthophotos with varying Ground Sampling Distances (GSD).
-- **Temporal diversity:** Images acquired between 2013 and 2023.
-- **Spatial diversity:** Coverage across different geographical regions of Spain.
-- **Pixel-level annotations:** Three semantic classes, including waste and leachate ponds.
-- **Background-only samples:** 21,318 images containing only background information.
-- **Generalization benchmarks:** Two complementary dataset distributions designed to evaluate spatial and temporal generalization.
-
 ## Dataset Statistics
 
 | Characteristic | Description |
