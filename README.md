@@ -35,9 +35,9 @@ The dataset is designed to support the development and evaluation of deep learni
 
 | Class | Description |
 |---|---|
-| **Waste** | Solid waste accumulations |
-| **Leachate Pond** | Liquid accumulation associated with landfill drainage |
-| **Background** | All other image regions |
+| **Waste** | Visible accumulations of solid, non-flowing materials, including piled or baled waste observable within or around landfill sites. |
+| **Leachate Pond** | Visibly contained liquid (leachate) accumulation areas associated with landfill drainage systems, typically characterized by homogeneous dark or reflective water surfaces. |
+| **Background** | Areas that do not correspond to waste or leachate pond classes. This class includes landfill infrastructure, soil, vegetation, roads, water bodies not identified as leachate ponds, and other surfaces or objects. |
 
 ## Dataset Distributions
 
