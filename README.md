@@ -4,13 +4,9 @@
 
 **WastePNOA** is a large-scale, Very-High-Resolution (VHR) aerial imagery dataset designed for the detection and semantic segmentation of solid waste disposal sites.
 
-The dataset is based on imagery acquired through the **Spanish National Aerial Orthophotography Plan** (*Plan Nacional de Ortofotografía Aérea - PNOA*), covering different geographical regions across Spain and multiple acquisition years between **2013 and 2023**.
+The dataset is based on imagery acquired through the **Spanish National Aerial Orthophotography Plan** (*Plan Nacional de Ortofotografía Aérea - PNOA*), covering different geographical regions across Spain and multiple acquisition years from **2013** to **2023**.
 
-WastePNOA comprises **24,884 image patches** collected from **132 landfill sites**, with each image having a spatial resolution of **512 × 512 pixels**. The dataset provides pixel-level annotations for three semantic classes:
-
-1. **Waste:** Visible accumulations of solid waste materials.
-2. **Leachate Pond:** Liquid accumulation areas associated with landfill drainage systems.
-3. **Background:** All remaining areas, including soil, vegetation, roads, infrastructure, and other surfaces.
+WastePNOA comprises **24,884 image patches** collected from **132 landfill sites**, with each image having a spatial resolution of **512 × 512 pixels**. The dataset provides pixel-level annotations for three semantic classes: **waste**, **leachate pond**, and **background**.
 
 The dataset is designed to support the development and evaluation of deep learning approaches for automated waste disposal site detection, semantic segmentation, and environmental monitoring.
 
