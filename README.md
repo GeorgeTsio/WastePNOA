@@ -68,7 +68,7 @@ The distribution is divided into four groups:
 
 ## Dataset Access
 
-The WastePNOA dataset is publicly available through the official M4D (Multimedia Understanding Group) website.
+The WastePNOA dataset is publicly available through the official M4D website.
 
 - **Dataset:** https://m4d.iti.gr/results/
 - **Publication:** https://doi.org/10.3390/rs18224003
