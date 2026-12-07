@@ -68,7 +68,7 @@ The distribution is divided into four groups:
 
 ## Dataset Access
 
-The WastePNOA dataset is publicly available through the official [M4D website](https://m4d.iti.gr/results/). To get the access credentials, fill out the following form, and they will be emailed to you: [Request Form](https://docs.google.com/forms/d/e/1FAIpQLSdGwvdS_eR6JWPV0jwAIsdUhIzsdN_r8sF0AoefLcma3o-JRg/viewform)
+The WastePNOA dataset is publicly available through the official [M4D website](https://m4d.iti.gr/results/). To get the access credentials, fill out the following form, and they will be emailed to you: [Request Form](https://docs.google.com/forms/d/e/1FAIpQLSdGwvdS_eR6JWPV0jwAIsdUhIzsdN_r8sF0AoefLcma3o-JRg/viewform).
 
 Please refer to the dataset access page for the available files and download instructions.
 
